@@ -360,7 +360,7 @@
       "path": "scripts/verify.ts",
       "owner": "X-ExtShared",
       "source": "standalone/verify.ts",
-      "sha256": "5f5bdb6cbdfd82db668a19e341f23b388d2020556e75bca4866a2f9586edf643"
+      "sha256": "6682350adac3067879698145e43d3ddf579f8a796575816c1a7707ab5af7f921"
     },
     {
       "path": "scripts/paths.ts",
@@ -409,60 +409,6 @@
       "owner": "X-ExtShared",
       "source": "scripts/chrome_session.ts",
       "sha256": "69f4d5aaf8c67d32cfa8a0100422be7ad1093fd257d1baa93dbecb1e31e64555"
-    },
-    {
-      "path": "extension_firefox/background.js",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/background.js",
-      "sha256": "315251c8c69522f3d3add0226c0dcea28dbd7f82b3ef0c6bf947d1a2cb14e199"
-    },
-    {
-      "path": "extension_firefox/bridge.js",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/bridge.js",
-      "sha256": "a1c71da1546dade5194f9ccb1b9deeb8b02d838dea8a4eab857862bca07ab963"
-    },
-    {
-      "path": "extension_firefox/desktop_adapter.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/desktop_adapter.ts",
-      "sha256": "c56041843b744375caca193f060dc0d49e7a62f15d81d213d92d7d9b1806dbac"
-    },
-    {
-      "path": "extension_firefox/temporary_install.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/temporary_install.ts",
-      "sha256": "662d9db7005799d1128763b711a427c3324fae3925026f57c2b9a39a9461b054"
-    },
-    {
-      "path": "extension_firefox/bridge.test.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/bridge.test.ts",
-      "sha256": "f414f75c9cd9b5cd1fa2755c6d4104a5a1da7091dccb65561d68972ffb513b95"
-    },
-    {
-      "path": "extension_firefox/desktop_adapter.test.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/desktop_adapter.test.ts",
-      "sha256": "22eecfa646b29f52353e425585977b1326d013c183a2b3ec6901c1278363328a"
-    },
-    {
-      "path": "extension_firefox/browser_fixture.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/browser_fixture.ts",
-      "sha256": "4842167c8ac3f8d80c46c7f5314f73d5f507e69fe2d5603a92451e8413666908"
-    },
-    {
-      "path": "extension_firefox/build.ts",
-      "owner": "X-ExtShared",
-      "source": "firefox_android/build.ts",
-      "sha256": "e314f0dadac534c271854db5e35cc7c729f041afe148d26ef67e4aa3889bc9fb"
-    },
-    {
-      "path": "scripts/package-firefox.sh",
-      "owner": "X-ExtShared",
-      "source": "scripts/package-firefox.sh",
-      "sha256": "fea57f7540de0256fa52a50e4c63c08a466b0be75e5c71aa33ac9de95562286c"
     },
     {
       "path": "scripts/calmly_package_guard.ts",

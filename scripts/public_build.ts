@@ -16,13 +16,8 @@ const selection = JSON.parse(
   await Deno.readTextFile(join(root, "public-source.json")),
 );
 const selected = new Set<string>(selection.files);
-const excludedDocumentation = [
-  "extension_firefox/README.md",
-  "extension_firefox/PLAN.md",
-];
 if (
-  selection.schemaVersion !== 1 || selected.size !== selection.files.length ||
-  excludedDocumentation.some((path) => selected.has(path))
+  selection.schemaVersion !== 1 || selected.size !== selection.files.length
 ) throw Error("Invalid independent source selection");
 for (const path of selected) {
   if (
@@ -91,25 +86,13 @@ if (receiptExists) {
 const lock = JSON.parse(
   await Deno.readTextFile(join(root, "dependencies.lock.json")),
 );
-const omitted: string[] = [];
 for (const pin of lock.files as { path: string; sha256: string }[]) {
   if (!selected.has(pin.path)) {
-    if (!excludedDocumentation.includes(pin.path)) {
-      throw Error(`Required runtime/build pin is not selected: ${pin.path}`);
-    }
-    omitted.push(pin.path);
-    continue;
+    throw Error(`Required runtime/build pin is not selected: ${pin.path}`);
   }
   if (await sha256(await Deno.readFile(join(root, pin.path))) !== pin.sha256) {
     throw Error(`Selected dependency pin differs: ${pin.path}`);
   }
-}
-if (
-  omitted.length !== 0 &&
-  JSON.stringify(omitted.sort()) !==
-    JSON.stringify(excludedDocumentation.sort())
-) {
-  throw Error("Expected no excluded documentation pins or exactly both");
 }
 const manifest = JSON.parse(
   await Deno.readTextFile(join(root, "extension_chrome/manifest.json")),
@@ -214,7 +197,7 @@ const receipt = {
   chromeId,
   seal,
   files,
-  omittedPinnedDocumentation: omitted,
+  omittedPinnedDocumentation: [],
   releaseReady: false,
   limits:
     "Local Chrome candidate only; no installed-browser, native or publication proof",

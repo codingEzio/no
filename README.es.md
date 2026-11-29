@@ -14,7 +14,7 @@ En “Cargar descomprimida” de Chrome, seleccione extension_chrome/. Añada do
 
 ## Límites de plataforma
 
-Chrome es el destino actual. El código Safari de escritorio conserva 0.99.0 y el CSS del popup usa la alternativa sans serif del sistema. El código completo del propietario conserva el script y los metadatos de tipografía anteriores; este cambio no migra las preferencias guardadas ni demuestra una sincronización completa de Safari. El código seleccionado omite iconos necesarios para generar el host nativo de forma independiente. Permisos, redirecciones reales, alternativa Service Worker y rendimiento requieren otra aceptación. Firefox está pausado. Compilar Chrome no acredita otros navegadores.
+Chrome es el destino actual. El código Safari de escritorio conserva 0.99.0 y el CSS del popup usa la alternativa sans serif del sistema. El código completo del propietario conserva el script y los metadatos de tipografía anteriores; este cambio no migra las preferencias guardadas ni demuestra una sincronización completa de Safari. El código seleccionado omite iconos necesarios para generar el host nativo de forma independiente. Permisos, redirecciones reales, alternativa Service Worker y rendimiento requieren otra aceptación. Compilar Chrome no acredita otros navegadores.
 
 ## Código y compilación
 
@@ -35,4 +35,4 @@ El código propio de esta versión usa GNU GPL versión3 solamente, GPL-3.0-only
 
 ## Valores privados opcionales
 
-Al cargar `extension_chrome/`, cree el archivo ignorado `extension_chrome/private-defaults.json`, por ejemplo `{"domains":["example.com"]}`, y recargue la extensión. Es solo datos: se excluye de exportaciones y paquetes de Chrome, Safari y Firefox. Los ajustes guardados tienen prioridad; si faltan, se conservan y priorizan las reglas dinámicas existentes. Sin ambos, un archivo ausente o ilegible da una lista vacía; JSON inválido informa un error. Safari y Firefox no usan estos valores.
+Al cargar `extension_chrome/`, cree el archivo ignorado `extension_chrome/private-defaults.json`, por ejemplo `{"domains":["example.com"]}`, y recargue la extensión. Es solo datos: se excluye de exportaciones y paquetes de Chrome y Safari. Los ajustes guardados tienen prioridad; si faltan, se conservan y priorizan las reglas dinámicas existentes. Sin ambos, un archivo ausente o ilegible da una lista vacía; JSON inválido informa un error. Safari no usa estos valores.

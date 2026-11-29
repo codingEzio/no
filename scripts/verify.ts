@@ -128,7 +128,7 @@ export async function verify() {
     files: byteHashes,
     dependencies: pins.files.length,
     otherBrowsers:
-      "Safari and Firefox retained source only; generation, signing, installation and live browser behavior are not verified by this receipt",
+      "Safari retained source only; generation, signing, installation and live browser behavior are not verified by this receipt",
   };
 }
 if (import.meta.main) {

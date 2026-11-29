@@ -50,14 +50,11 @@ deno task check
 
 Desktop macOS Safari source metadata is also 0.99.0. Its retained runtime has
 separate native source, generation and signing requirements; Chrome packaging
-does not prove Safari installation or runtime behavior. Firefox delivery remains
-paused. No command above resumes either port.
+does not prove Safari installation or runtime behavior.
 
 ## Build a copied source candidate
 
-A copied source candidate excludes private operational documents. The current
-lock does not require the private Firefox README or PLAN; all listed pins remain
-subject to verification. In a copied candidate, run:
+A copied source candidate excludes private operational documents and verifies all listed pins. In a copied candidate, run:
 
 ```sh
 deno task check
@@ -73,7 +70,7 @@ trusted review record. A missing or changed runtime/build pin still fails. It
 writes an immutable Chrome
 candidate and relative-path receipt under `Local/public-build/`. Repeating it
 verifies the same output without overwriting mismatches. It needs neither Git
-history nor sibling checkouts and does not build or activate Firefox.
+history nor sibling checkouts.
 
 ## Local source review
 
@@ -108,12 +105,6 @@ the selected source. The manifest declares DNR redirect and host access, but
 installed site permission, actual redirects, Service Worker fallback and
 performance still need separate Safari acceptance.
 
-The isolated candidate uses new Firefox add-on IDs without personal naming. They
-are separate identities and cannot upgrade existing Firefox installations in place.
-The Firefox adapter is pinned from shared source; the builder is a no-maintained
-derivative with private-file exclusion and fresh-target checks. Shared owner
-sources remain unchanged.
-
 This candidate also generalizes shared design review notes and updates its local
 lock; source assets and license notices remain unchanged.
 
@@ -122,4 +113,4 @@ Users can add domains; existing saved rules are retained by the storage migratio
 
 ### Optional private defaults
 
-A fresh public checkout has an empty block list. To use private defaults when loading `extension_chrome/` directly, create the ignored file `extension_chrome/private-defaults.json` with `{"domains":["example.com"]}` and reload the extension. The file is data, not executable code, and is excluded from source exports and Chrome, Safari and Firefox packages. Existing saved settings always win. When settings are absent, existing dynamic rules are preserved and take precedence. Without either, a missing or unreadable file gives an empty default; invalid JSON is reported. A separate private candidate can still be made from `Local/private-defaults.json` using `deno task private:build`. Safari and Firefox do not use these Chrome defaults.
+A fresh public checkout has an empty block list. To use private defaults when loading `extension_chrome/` directly, create the ignored file `extension_chrome/private-defaults.json` with `{"domains":["example.com"]}` and reload the extension. The file is data, not executable code, and is excluded from source exports and Chrome and Safari packages. Existing saved settings always win. When settings are absent, existing dynamic rules are preserved and take precedence. Without either, a missing or unreadable file gives an empty default; invalid JSON is reported. A separate private candidate can still be made from `Local/private-defaults.json` using `deno task private:build`. Safari does not use these Chrome defaults.

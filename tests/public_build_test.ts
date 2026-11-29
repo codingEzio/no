@@ -90,8 +90,6 @@ Deno.test("synthetic independent build preserves policy and source boundaries", 
           path: "shared/fixture.txt",
           sha256: await hash(new TextEncoder().encode("synthetic pin")),
         },
-        { path: "extension_firefox/README.md" },
-        { path: "extension_firefox/PLAN.md" },
       ],
     }),
   );
@@ -240,10 +238,7 @@ Deno.test("synthetic independent build preserves policy and source boundaries", 
     await Deno.writeTextFile(pathsFile, originalPaths);
     await Deno.remove(sourceReceiptPath);
     assert.equal(receipt.releaseReady, false);
-    assert.deepEqual(receipt.omittedPinnedDocumentation, [
-      "extension_firefox/PLAN.md",
-      "extension_firefox/README.md",
-    ]);
+    assert.deepEqual(receipt.omittedPinnedDocumentation, []);
     assert.equal((await run()).code, 0);
     const safariManifest = join(
       fixture,
