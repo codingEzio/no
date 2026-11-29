@@ -7,9 +7,9 @@
   "limitations": [
     "Project-owned code in no 0.99.1 is GPL-3.0-only; prior MIT grants remain historical. Third-party assets retain their own terms and notices.",
     "Private operational records and Git history are excluded; pattern checks do not prove absence of secrets.",
-    "Chrome source checks do not establish installed-browser acceptance. Firefox source and Safari functionality remain unverified.",
+    "Chrome source checks do not establish installed-browser acceptance. Safari functionality remains unverified.",
     "Safari native host regeneration lacks selected icon inputs; signing, installation and site permissions remain unverified.",
-    "Native Termux builds are not supported or verified. The retained Firefox packaging scripts include an Android system-linker path; Firefox delivery remains paused."
+    "Native Termux builds are not supported or verified."
   ],
   "files": [
     ".gitignore",
