@@ -1,41 +1,20 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>no</title>
-    <link rel="stylesheet" href="popup.css">
-    <link rel="stylesheet" href="glyphgrove/faces-local.css">
-    <script src="ui-interactions.js" defer></script>
-</head>
-  <body>
-    <div class="popup">
-      <header>
-        <img src="icons/icon-32.png" width="24" height="24" alt="">
-        <strong>no</strong>
-        <span class="fill"></span>
-        <small id="version"></small>
-      </header>
-      <main>
-        <details id="domains-panel" open>
-          <summary>
-            <span data-i18n="domains">Blocked domains</span>
-            <span id="count" class="count"></span>
-          </summary>
-          <div id="entries" class="entries"></div>
-        </details>
-        <label class="font-row"><span data-i18n="fontLabel">Font</span><select id="font-choice"><option value="system" data-i18n="fontDefault">Default</option><option value="pixel">GlyphgrovePixel</option><option value="departure">GlyphgroveDeparture</option></select></label>
-        <div class="actions">
-          <button type="button" id="add" data-i18n="add">Add</button>
-          <button type="button" id="save" class="primary" data-i18n="save">
-            Save
-          </button>
-        </div>
-      </main>
-      <footer>
-        <p id="status" class="status" role="status" aria-live="polite"></p>
-      </footer>
-    </div>
-    <script type="module" src="popup.js"></script>
-    <script src="font-choice.js"></script>
-  </body>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Blocklist</title><link rel="stylesheet" href="panel.css">
+<header><img src="icons/16.png" alt="" width="16" height="16"><h1>My Blocklist</h1></header>
+<main>
+  <form id="add" class="field">
+    <label for="domain" data-msg="domainOrUrl"></label>
+    <div class="row"><input id="domain" type="text" required spellcheck="false" autocomplete="off" maxlength="2048" placeholder="video.example" disabled><button id="addDomain" type="submit" data-msg="add" disabled></button></div>
+    <p id="inputError" class="error" role="alert" hidden></p>
+  </form>
+  <ul id="domains" class="list" data-label="rules"></ul>
+</main>
+<footer><output id="status" class="status grow" role="status" data-msg="loading"></output>
+  <button id="reload" type="button" hidden data-msg="reload"></button>
+  <button id="retry" type="button" hidden data-msg="retry"></button>
+  <button id="save" class="primary" type="button" disabled data-msg="save"></button>
+</footer>
+<script type="module" src="popup.js"></script>
 </html>

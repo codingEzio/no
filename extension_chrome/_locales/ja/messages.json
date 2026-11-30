@@ -1,62 +1,74 @@
 {
-  "extName": {
-    "message": "no"
+  "productDescription": {
+    "message": "自分のドメイン一覧でサイトをブロックします。"
   },
-  "extDescription": {
-    "message": "指定したドメインをブロックし、ウインドウ全体に NO ✋ を表示します。"
-  },
-  "domains": {
-    "message": "ブロックするドメイン"
-  },
-  "site": {
-    "message": "サイト"
+  "domainOrUrl": {
+    "message": "ドメインまたは URL"
   },
   "add": {
     "message": "追加"
   },
-  "save": {
-    "message": "保存"
-  },
-  "saving": {
-    "message": "保存中…"
-  },
-  "saved": {
-    "message": "保存して適用しました。"
-  },
-  "pending": {
-    "message": "本機に保存しました。ルールは未適用です。保存を選んで再試行してください。"
-  },
-  "conflict": {
-    "message": "別の場所でリストが変更されました。もう一度保存すると上書きできます。"
-  },
-  "storage": {
-    "message": "保存できません。もう一度お試しください。"
-  },
-  "settings": {
-    "message": "設定が無効です。このパネルを開き直してください。"
+  "rules": {
+    "message": "ブロックルール"
   },
   "loading": {
-    "message": "読み込み中…"
+    "message": "ルールを読み込み中…"
   },
-  "domain": {
-    "message": "無効なドメイン：$1"
+  "reload": {
+    "message": "再読み込み"
   },
-  "row": {
-    "message": "$1 行目：$2"
+  "retry": {
+    "message": "適用を再試行"
   },
-  "limit": {
-    "message": "ドメインは最大$1件までです。"
+  "save": {
+    "message": "保存して適用"
   },
-  "access": {
-    "message": "ブロックするには、ブラウザの拡張機能設定でWebサイトへのアクセスを許可してください。"
+  "remove": {
+    "message": "削除"
+  },
+  "blockDomain": {
+    "message": "{0} をブロック"
+  },
+  "removeDomain": {
+    "message": "{0} を削除"
+  },
+  "empty": {
+    "message": "ルールがありません。"
+  },
+  "applied": {
+    "message": "適用済み: {0} 件"
+  },
+  "unsaved": {
+    "message": "未適用の変更があります。"
+  },
+  "pending": {
+    "message": "保存済み。ルールは適用待ちです。"
+  },
+  "invalidDomain": {
+    "message": "ドメインまたは HTTP(S) URL を入力してください。"
+  },
+  "duplicate": {
+    "message": "このドメインは登録済みです。"
+  },
+  "loadError": {
+    "message": "一覧を読み込めません。再読み込みしてください。"
+  },
+  "saving": {
+    "message": "保存して適用中…"
+  },
+  "stale": {
+    "message": "別のウィンドウで変更されています。再読み込みすると下書きが置き換わります。"
+  },
+  "saveError": {
+    "message": "保存できません。編集内容は残っています。"
+  },
+  "unknownSave": {
+    "message": "保存を確認できません。再読み込みして一覧を確認してください。"
   },
   "blocked": {
-    "message": "ブロックしました"
+    "message": "アクセスをブロックしました"
   },
-  "fontLabel": {
-    "message": "フォント"
-  },
-  "fontDefault": {
-    "message": "デフォルト"
+  "manage": {
+    "message": "一覧を管理"
   }
 }

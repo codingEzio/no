@@ -1,62 +1,74 @@
 {
-  "extName": {
-    "message": "no"
+  "productDescription": {
+    "message": "Block websites with your own domain list."
   },
-  "extDescription": {
-    "message": "Block chosen domains with a full-window NO ✋."
-  },
-  "domains": {
-    "message": "Blocked domains"
-  },
-  "site": {
-    "message": "Site"
+  "domainOrUrl": {
+    "message": "Domain or URL"
   },
   "add": {
     "message": "Add"
   },
-  "save": {
-    "message": "Save"
-  },
-  "saving": {
-    "message": "Saving…"
-  },
-  "saved": {
-    "message": "Saved and applied."
-  },
-  "pending": {
-    "message": "Saved locally. Rules are pending. Select Save to retry."
-  },
-  "conflict": {
-    "message": "The list changed elsewhere. Select Save again to overwrite it."
-  },
-  "storage": {
-    "message": "Could not save. Try again."
-  },
-  "settings": {
-    "message": "Invalid settings. Reopen this panel."
+  "rules": {
+    "message": "Blocklist rules"
   },
   "loading": {
-    "message": "Loading…"
+    "message": "Reading rules…"
   },
-  "domain": {
-    "message": "Invalid domain: $1"
+  "reload": {
+    "message": "Reload list"
   },
-  "row": {
-    "message": "Row $1: $2"
+  "retry": {
+    "message": "Retry apply"
   },
-  "limit": {
-    "message": "Use at most $1 domains."
+  "save": {
+    "message": "Save and apply"
   },
-  "access": {
-    "message": "Allow website access in the browser’s extension settings for blocking to work."
+  "remove": {
+    "message": "Remove"
+  },
+  "blockDomain": {
+    "message": "Block {0}"
+  },
+  "removeDomain": {
+    "message": "Remove {0}"
+  },
+  "empty": {
+    "message": "No rules yet."
+  },
+  "applied": {
+    "message": "Applied rules: {0}"
+  },
+  "unsaved": {
+    "message": "Unapplied changes."
+  },
+  "pending": {
+    "message": "Saved. Rules still need to be applied."
+  },
+  "invalidDomain": {
+    "message": "Enter a domain or an HTTP(S) URL."
+  },
+  "duplicate": {
+    "message": "This domain is already listed."
+  },
+  "loadError": {
+    "message": "Could not read the list. Reload to retry."
+  },
+  "saving": {
+    "message": "Saving and applying…"
+  },
+  "stale": {
+    "message": "Changed elsewhere. Reload the saved list to replace this draft."
+  },
+  "saveError": {
+    "message": "Could not save the list. Your edits are still here."
+  },
+  "unknownSave": {
+    "message": "Could not confirm the save. Reload to check the saved list."
   },
   "blocked": {
-    "message": "Blocked"
+    "message": "Access blocked"
   },
-  "fontLabel": {
-    "message": "Font"
-  },
-  "fontDefault": {
-    "message": "Default"
+  "manage": {
+    "message": "Manage list"
   }
 }

@@ -1,62 +1,74 @@
 {
-  "extName": {
-    "message": "no"
+  "productDescription": {
+    "message": "Bloquea sitios con tu lista de dominios."
   },
-  "extDescription": {
-    "message": "Bloquea dominios con un NO ✋ que ocupa toda la ventana."
-  },
-  "domains": {
-    "message": "Dominios bloqueados"
-  },
-  "site": {
-    "message": "Sitio"
+  "domainOrUrl": {
+    "message": "Dominio o URL"
   },
   "add": {
     "message": "Añadir"
   },
-  "save": {
-    "message": "Guardar"
-  },
-  "saving": {
-    "message": "Guardando…"
-  },
-  "saved": {
-    "message": "Guardado y aplicado."
-  },
-  "pending": {
-    "message": "Guardado en el dispositivo. Las reglas están pendientes. Selecciona Guardar para reintentar."
-  },
-  "conflict": {
-    "message": "La lista cambió en otro lugar. Selecciona Guardar de nuevo para sobrescribirla."
-  },
-  "storage": {
-    "message": "No se pudo guardar. Inténtalo de nuevo."
-  },
-  "settings": {
-    "message": "Configuración no válida. Vuelve a abrir este panel."
+  "rules": {
+    "message": "Reglas de bloqueo"
   },
   "loading": {
-    "message": "Cargando…"
+    "message": "Leyendo reglas…"
   },
-  "domain": {
-    "message": "Dominio no válido: $1"
+  "reload": {
+    "message": "Volver a cargar"
   },
-  "row": {
-    "message": "Fila $1: $2"
+  "retry": {
+    "message": "Reintentar"
   },
-  "limit": {
-    "message": "Usa un máximo de $1 dominios."
+  "save": {
+    "message": "Guardar y aplicar"
   },
-  "access": {
-    "message": "Permite el acceso a los sitios en la configuración de la extensión para activar el bloqueo."
+  "remove": {
+    "message": "Quitar"
+  },
+  "blockDomain": {
+    "message": "Bloquear {0}"
+  },
+  "removeDomain": {
+    "message": "Quitar {0}"
+  },
+  "empty": {
+    "message": "No hay reglas."
+  },
+  "applied": {
+    "message": "Reglas aplicadas: {0}"
+  },
+  "unsaved": {
+    "message": "Hay cambios sin aplicar."
+  },
+  "pending": {
+    "message": "Guardado. Falta aplicar las reglas."
+  },
+  "invalidDomain": {
+    "message": "Introduce un dominio o URL HTTP(S)."
+  },
+  "duplicate": {
+    "message": "El dominio ya está en la lista."
+  },
+  "loadError": {
+    "message": "No se pudo leer la lista. Vuelve a cargarla."
+  },
+  "saving": {
+    "message": "Guardando y aplicando…"
+  },
+  "stale": {
+    "message": "La lista cambió en otra ventana. Recárgala para sustituir el borrador."
+  },
+  "saveError": {
+    "message": "No se pudo guardar. Tus cambios siguen aquí."
+  },
+  "unknownSave": {
+    "message": "No se pudo confirmar el guardado. Recarga la lista."
   },
   "blocked": {
-    "message": "Bloqueado"
+    "message": "Acceso bloqueado"
   },
-  "fontLabel": {
-    "message": "Fuente"
-  },
-  "fontDefault": {
-    "message": "Predeterminada"
+  "manage": {
+    "message": "Gestionar lista"
   }
 }

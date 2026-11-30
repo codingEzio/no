@@ -1,62 +1,74 @@
 {
-  "extName": {
-    "message": "no"
+  "productDescription": {
+    "message": "用自己的網域清單封鎖網站。"
   },
-  "extDescription": {
-    "message": "封鎖指定網域，顯示填滿視窗的 NO ✋。"
-  },
-  "domains": {
-    "message": "封鎖網域"
-  },
-  "site": {
-    "message": "網站"
+  "domainOrUrl": {
+    "message": "網域或網址"
   },
   "add": {
     "message": "新增"
   },
-  "save": {
-    "message": "儲存"
-  },
-  "saving": {
-    "message": "儲存中…"
-  },
-  "saved": {
-    "message": "已儲存並套用。"
-  },
-  "pending": {
-    "message": "已儲存在本機，規則尚待套用。請選擇「儲存」重試。"
-  },
-  "conflict": {
-    "message": "清單已在其他地方更新。再選一次「儲存」即可覆寫。"
-  },
-  "storage": {
-    "message": "無法儲存，請再試一次。"
-  },
-  "settings": {
-    "message": "設定無效，請重新開啟此面板。"
+  "rules": {
+    "message": "封鎖規則"
   },
   "loading": {
-    "message": "載入中…"
+    "message": "正在讀取規則…"
   },
-  "domain": {
-    "message": "無效的網域：$1"
+  "reload": {
+    "message": "重讀清單"
   },
-  "row": {
-    "message": "第 $1 列：$2"
+  "retry": {
+    "message": "重試套用"
   },
-  "limit": {
-    "message": "最多可設定 $1 個網域。"
+  "save": {
+    "message": "儲存並套用"
   },
-  "access": {
-    "message": "請在瀏覽器的擴充功能設定中允許網站存取，封鎖才會生效。"
+  "remove": {
+    "message": "移除"
+  },
+  "blockDomain": {
+    "message": "封鎖 {0}"
+  },
+  "removeDomain": {
+    "message": "移除 {0}"
+  },
+  "empty": {
+    "message": "尚無封鎖規則。"
+  },
+  "applied": {
+    "message": "已套用 {0} 條規則"
+  },
+  "unsaved": {
+    "message": "有尚未套用的變更。"
+  },
+  "pending": {
+    "message": "已儲存，封鎖規則待套用。"
+  },
+  "invalidDomain": {
+    "message": "請輸入有效網域或 HTTP(S) 網址。"
+  },
+  "duplicate": {
+    "message": "此網域已在清單中。"
+  },
+  "loadError": {
+    "message": "無法讀取清單。請重讀清單。"
+  },
+  "saving": {
+    "message": "正在儲存並套用…"
+  },
+  "stale": {
+    "message": "清單已在其他視窗修改。重讀會取代目前草稿。"
+  },
+  "saveError": {
+    "message": "清單儲存失敗，編輯仍保留。"
+  },
+  "unknownSave": {
+    "message": "無法確認儲存結果。重讀以查看實際清單。"
   },
   "blocked": {
-    "message": "已封鎖"
+    "message": "存取已封鎖"
   },
-  "fontLabel": {
-    "message": "字型"
-  },
-  "fontDefault": {
-    "message": "預設"
+  "manage": {
+    "message": "管理清單"
   }
 }
