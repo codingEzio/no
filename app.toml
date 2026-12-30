@@ -1,0 +1,18 @@
+id = "extno"
+name = "X-ExtNo"
+kind = "ext"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = ["./Local"]
+config_paths = ["./deno.json", "./extension_chrome/manifest.json", "./safari_identity.conf"]
+git_policy = "private"
+notes = "Unpacked Chrome product. Browser state and private defaults are kept in place."
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "extension"
+"inputs" = ["extension_chrome"]
