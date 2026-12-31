@@ -1,5 +1,11 @@
 import { createController } from "./src/controller.js";
 import { normalizeDomainInput, PolicyError } from "./src/core.js";
+import {
+  autoTransport,
+  createSyncScheduler,
+  detectBrowser,
+  ids as syncIds,
+} from "./src/config-sync.js";
 
 const api = globalThis.chrome;
 async function loadDefaults() {
@@ -28,12 +34,35 @@ const controller = supportsPrivateDefaults
   ? createController(api, loadDefaults, true)
   : createController(api);
 
+const configSync = createSyncScheduler(
+  () => ({
+    browser: detectBrowser(),
+    extensionId: syncIds.blocklist,
+    storage: api.storage,
+    blocklist: controller,
+  }),
+  autoTransport(),
+  {
+    onError: (error) => console.warn("My Blocklist config sync:", error),
+  },
+);
+
 // Durable intent is replayed on install, browser start and every worker start.
 function recover() {
-  controller.reconcile().catch((error) =>
-    console.error("no", error.code, error.message)
+  controller.reconcile().then(
+    () => configSync.trigger(0),
+    (error) => console.error("no", error.code, error.message),
   );
 }
+
+api.storage.onChanged.addListener((changes, area) => {
+  if (
+    area === "local" && Object.hasOwn(changes, "settings") &&
+    !configSync.isRunning()
+  ) {
+    configSync.trigger();
+  }
+});
 
 api.runtime.onInstalled.addListener(recover);
 api.runtime.onStartup.addListener(recover);
